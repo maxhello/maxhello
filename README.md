@@ -8,7 +8,7 @@ Backend & systems engineer exploring AI.
 ## 🦉 English streak
 
 <!-- duolingo-badge:start -->
-🔥 **127**-day streak · ⚡ **99,041** XP · last 14 days ▂▄▂█▃▅▃▃▃▂▅▃▆▄ · updated 2026-11-30
+🔥 **128**-day streak · ⚡ **99,881** XP · last 14 days ▄▂█▃▅▃▃▃▂▅▃▆▄▇ · updated 2026-12-01
 <!-- duolingo-badge:end -->
 
 _Auto-refreshed daily from [my learning-data pipeline](https://github.com/maxhello/maxhello.github.io/blob/main/data/duolingo-history.json) — no third-party trackers, just my own automation._
